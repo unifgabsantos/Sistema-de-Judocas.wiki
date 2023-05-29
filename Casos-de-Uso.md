@@ -12,7 +12,7 @@
 | Risco                                |Baixo                             |
 | Pré-condições / Suposições           |1. O secretário está com o sistema iniciado na tela principal<br>2. A taxa de filiação já foi paga;|
 | Trigger                              |O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação.                             |
-| Fluxo de Eventos                     |O Aluno ou Professor solicita filiação de um aluno.<br>2. O Secretário seleciona a opção "Cadastrar Aluno" no sistema.<br>3. O Sistema exibe a tela de cadastro de alunos.<br>4. O Aluno ou Professor fornece os dados do aluno a ser cadastrado.<br>5. O Secretário insere os dados do Aluno no sistema.<br>6. O Secretário seleciona a opção "Confirmar Cadastro".<br>7. O Sistema confirma a filiação do Aluno e emite a carteira de filiado.                             |
+| Fluxo de Eventos                     |1. O Aluno ou Professor solicita filiação de um aluno.<br>2. O Secretário seleciona a opção "Cadastrar Aluno" no sistema.<br>3. O Sistema exibe a tela de cadastro de alunos.<br>4. O Aluno ou Professor fornece os dados do aluno a ser cadastrado.<br>5. O Secretário insere os dados do Aluno no sistema.<br>6. O Secretário seleciona a opção "Confirmar Cadastro".<br>7. O Sistema confirma a filiação do Aluno e emite a carteira de filiado.                             |
 | Fluxo Alternativo                    |                             |
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
