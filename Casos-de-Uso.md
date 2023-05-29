@@ -8,8 +8,8 @@
 | Identificador                        |UC001                         |
 | Descrição                            |Registra Aluno no Sistema |
 | Ator(es)                             |Primário: Secretário<br>Secundário: Aluno, Professor|
-| Prioridade                           |                             |
-| Risco                                |                             |
+| Prioridade                           |Alta                             |
+| Risco                                |Baixo                             |
 | Pré-condições / Suposições           |                             |
 | Trigger                              |                             |
 | Fluxo de Eventos                     |                             |
