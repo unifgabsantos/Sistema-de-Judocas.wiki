@@ -3,6 +3,7 @@
 
 ## Especificações
 
+### UC001 - Adicionar Aluno
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
 | Identificador                        |                             |
