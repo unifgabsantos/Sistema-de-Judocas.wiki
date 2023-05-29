@@ -57,7 +57,7 @@
 
 ***
 
-## UC004 - Deletar Aluno
+## UC004 - Apagar Aluno
 
 | | Caso de Uso |
 | --- | --- |
@@ -133,7 +133,7 @@
 
 ***
 
-## UC008 - Deletar Professor
+## UC008 - Apagar Professor
 
 | | Caso de Uso |
 | --- | --- |
@@ -189,7 +189,7 @@
 
 ***
 
-## UC011 - Emitir relatório
+## UC011 - Gerar relatório
 
 | | Caso de Uso |
 | --- | --- |
@@ -205,7 +205,7 @@
 | Pós-condições | 1. O Sistema imprime o relatório escolhido |
 | Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
 
-## UC012 - Adicionar Entidade
+## UC012 - Adicionar Entidade/Academias
 
 | | Caso de Uso |
 | --- | --- |
@@ -224,7 +224,7 @@
 
 ***
 
-## UC013 - Atualizar Entidade
+## UC013 - Atualizar Entidade/Academias
 
 | | Caso de Uso |
 | --- | --- |
@@ -243,7 +243,7 @@
 
 ***
 
-## UC014 - Deletar Entidade
+## UC014 - Apagar Entidade/Academias
 
 | | Caso de Uso |
 | --- | --- |
@@ -262,7 +262,7 @@
 
 ***
 
-## UC015 - Buscar Entidade
+## UC015 - Buscar Entidade/Academias
 
 | | Caso de Uso |
 | --- | --- |
