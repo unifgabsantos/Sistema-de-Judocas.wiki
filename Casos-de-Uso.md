@@ -6,9 +6,9 @@
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
 | Identificador                        |UC001                         |
-| Descrição                            |Registra Aluno no Sistema                             |
-| Ator(es)                             |Primário: Secretário
-Secundário:Aluno, Professor                             |
+| Descrição                            |Registra Aluno no Sistema |
+| Ator(es)                             |Primário: Secretário 
+Secundário:Aluno, Professor|
 | Prioridade                           |                             |
 | Risco                                |                             |
 | Pré-condições / Suposições           |                             |
