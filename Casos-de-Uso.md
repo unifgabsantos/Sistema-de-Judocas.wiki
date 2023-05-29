@@ -1,9 +1,9 @@
-## Diagrama
+# Diagrama
 ![](https://raw.githubusercontent.com/unifgabsantos/Sistema-de-Judocas/master/Documents/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
-## Especificações
+# Especificações
 
-### UC001 - Adicionar Aluno
+## UC001 - Adicionar Aluno
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
 | Identificador                        |                             |
