@@ -2,10 +2,10 @@
 ![](https://raw.githubusercontent.com/unifgabsantos/Sistema-de-Judocas/master/Documents/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
 # Especificações
-## UCUC001 - Adicionar Aluno
+## UC001 - Adicionar Aluno
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC001                         |
+| Identificador                        |UC001                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -17,10 +17,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC002 - Adicionar Professor
+## UC002 - Adicionar Professor
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC002                         |
+| Identificador                        |UC002                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -32,10 +32,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC003 - Emitir Carteira de Filiado
+## UC003 - Emitir Carteira de Filiado
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC003                         |
+| Identificador                        |UC003                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -47,10 +47,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC004 - Apagar Aluno
+## UC004 - Apagar Aluno
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC004                         |
+| Identificador                        |UC004                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -62,10 +62,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC005 - Atualizar Aluno
+## UC005 - Atualizar Aluno
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC005                         |
+| Identificador                        |UC005                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -77,10 +77,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC006 - Buscar Aluno
+## UC006 - Buscar Aluno
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC006                         |
+| Identificador                        |UC006                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -92,10 +92,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC007 - Emitir 2º via carteira de filiado
+## UC007 - Emitir 2º via carteira de filiado
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC007                         |
+| Identificador                        |UC007                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -107,10 +107,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC008 - Apagar Professor
+## UC008 - Apagar Professor
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC008                         |
+| Identificador                        |UC008                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -122,10 +122,10 @@
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
 
-## UCUC009 - Atualizar Professor
+## UC009 - Atualizar Professor
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | UC009                         |
+| Identificador                        |UC009                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
@@ -140,7 +140,7 @@
 ## UC010 - Buscar Professor
 | Caso de Uso                          |                             |
 | ------------------------------------ | --------------------------- |
-| Identificador                        | 010                         |
+| Identificador                        | UC010                         |
 | Descrição                            |                             |
 | Ator(es)                             |                             |
 | Prioridade                           |                             |
