@@ -12,8 +12,8 @@
 | Prioridade                           | Alta                        |
 | Risco                                | Baixo                       |
 | Pré-condições / Suposições           | 1. A máquina do secretário está operável.  |
-|                                      | 2. O secretário entrou no sistema com seu login e está na tela principal. |
-|                                      | 3. O aluno aceitou as condições de filiação e a taxa já foi paga. |
+ 2. O secretário entrou no sistema com seu login e está na tela principal. |
+ 3. O aluno aceitou as condições de filiação e a taxa já foi paga. |
 | Trigger                              | O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação. |
 | Fluxo de Eventos                     | 1. O Aluno ou Professor solicita filiação de um aluno; |
 |                                      | 2. O Secretário seleciona a opção “Cadastrar Aluno” no sistema; |
