@@ -11,7 +11,7 @@
 | Prioridade                           |Alta                             |
 | Risco                                |Baixo                             |
 | Pré-condições / Suposições           |1. O secretário está com o sistema iniciado na tela principal<br>2. A taxa de filiação já foi paga;|
-| Trigger                              |                             |
+| Trigger                              |O Aluno ou Professor solicita ao secretário filiação de Aluno na Federação.                             |
 | Fluxo de Eventos                     |                             |
 | Fluxo Alternativo                    |                             |
 | Pós-condições                        |                             |
