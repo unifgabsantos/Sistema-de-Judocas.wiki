@@ -1,5 +1,3 @@
-# Sistema de Judocas
-
 ## Integrantes
 
 * Gabriel Lopes Parreira dos Santos - RA: 22.219.003-5
