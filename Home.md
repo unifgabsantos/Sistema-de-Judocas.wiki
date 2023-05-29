@@ -1,4 +1,4 @@
-Welcome to the Sistema-de-Judocas wiki!
+# Sistema de Judocas
 
 ## Integrantes
 
