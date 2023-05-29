@@ -31,3 +31,17 @@
 | Fluxo Alternativo                    |                             |
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
+##UC003 - Emitir Carteira de Filiado
+| Caso de Uso                          |                             |
+| ------------------------------------ | --------------------------- |
+| Identificador                        |                             |
+| Descrição                            |                             |
+| Ator(es)                             |                             |
+| Prioridade                           |                             |
+| Risco                                |                             |
+| Pré-condições / Suposições           |                             |
+| Trigger                              |                             |
+| Fluxo de Eventos                     |                             |
+| Fluxo Alternativo                    |                             |
+| Pós-condições                        |                             |
+| Requisitos não-funcionais relacionados |                             |
