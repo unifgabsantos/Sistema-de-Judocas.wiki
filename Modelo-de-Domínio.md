@@ -1,1 +1,1 @@
-teste
+![](https://raw.githubusercontent.com/unifgabsantos/Sistema-de-Judocas/master/Documents/Diagrama%20de%20Dominio.png)
