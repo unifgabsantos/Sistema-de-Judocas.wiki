@@ -3,7 +3,7 @@
 
 ## Especificações
 
-|  | Caso de Uso |
-|----------|----------|----------|
-| Identificador   | Dado 2 
-| Descrição   | Dado 5   
+| Coluna 1 | Coluna 2 | Coluna 3 |
+| --- | --- | --- |
+| Dado 1 | Dado 2 | Dado 3 |
+| Dado 4 | Dado 5 | Dado 6 |
