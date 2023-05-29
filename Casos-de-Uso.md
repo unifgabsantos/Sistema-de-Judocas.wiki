@@ -2,7 +2,7 @@
 ![](https://raw.githubusercontent.com/unifgabsantos/Sistema-de-Judocas/master/Documents/Diagrama%20de%20Casos%20de%20Uso.PNG)
 
 # Especificações
-# UC001 - Adicionar Aluno
+## UC001 - Adicionar Aluno
 
 | | Caso de Uso |
 | --- | --- |
@@ -22,7 +22,7 @@
 ***
 
 
-# UC002 - Buscar Aluno
+## UC002 - Buscar Aluno
 
 | | Caso de Uso |
 | --- | --- |
@@ -42,7 +42,7 @@
 ***
 
 
-# UC003 - Atualizar Aluno
+## UC003 - Atualizar Aluno
 
 | | Caso de Uso |
 | --- | --- |
@@ -61,7 +61,7 @@
 
 ***
 
-# UC004 - Deletar Aluno
+## UC004 - Deletar Aluno
 
 | | Caso de Uso |
 | --- | --- |
@@ -81,7 +81,7 @@
 ***
 
 
-# UC005 - Adicionar Professor
+## UC005 - Adicionar Professor
 
 | | Caso de Uso |
 | --- | --- |
@@ -100,7 +100,7 @@
 
 ***
 
-# UC006 - Buscar Professor
+## UC006 - Buscar Professor
 
 | | Caso de Uso |
 | --- | --- |
@@ -119,7 +119,7 @@
 
 ***
 
-# UC007 - Atualizar Professor
+## UC007 - Atualizar Professor
 | | Caso de Uso |
 | --- | --- |
 | Identificador | UC007 |
@@ -137,7 +137,7 @@
 
 ***
 
-# UC008 - Deletar Professor
+## UC008 - Deletar Professor
 
 | | Caso de Uso |
 | --- | --- |
@@ -157,7 +157,7 @@
 ***
 
 
-# UC009 - Adicionar Entidade
+## UC009 - Adicionar Entidade
 
 | | Caso de Uso |
 | --- | --- |
@@ -176,7 +176,7 @@
 
 ***
 
-# UC010 - Buscar Entidade
+## UC010 - Buscar Entidade
 
 | | Caso de Uso |
 | --- | --- |
@@ -196,7 +196,7 @@
 ***
 
 
-# UC011 - Atualizar Entidade
+## UC011 - Atualizar Entidade
 
 | | Caso de Uso |
 | --- | --- |
@@ -215,7 +215,7 @@
 
 ***
 
-# UC012 - Deletar Entidade
+## UC012 - Deletar Entidade
 
 | | Caso de Uso |
 | --- | --- |
@@ -235,7 +235,7 @@
 ***
 
 
-# UC013 - Emitir Carteira de Filiado
+## UC013 - Emitir Carteira de Filiado
 
 | | Caso de Uso |
 | --- | --- |
@@ -255,7 +255,7 @@
 ***
 
 
-# UC014 - Emitir 2° via da Carteira de Filiado
+## UC014 - Emitir 2° via da Carteira de Filiado
 
 | | Caso de Uso |
 | --- | --- |
@@ -274,7 +274,7 @@
 
 ***
 
-# UC015 - Emitir relatório
+## UC015 - Emitir relatório
 
 | | Caso de Uso |
 | --- | --- |
