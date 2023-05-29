@@ -17,4 +17,17 @@
 | Fluxo Alternativo                    |                             |
 | Pós-condições                        |                             |
 | Requisitos não-funcionais relacionados |                             |
-## UC002 - t
+## UC002 - Adicionar Professor
+| Caso de Uso                          |                             |
+| ------------------------------------ | --------------------------- |
+| Identificador                        |                             |
+| Descrição                            |                             |
+| Ator(es)                             |                             |
+| Prioridade                           |                             |
+| Risco                                |                             |
+| Pré-condições / Suposições           |                             |
+| Trigger                              |                             |
+| Fluxo de Eventos                     |                             |
+| Fluxo Alternativo                    |                             |
+| Pós-condições                        |                             |
+| Requisitos não-funcionais relacionados |                             |
