@@ -10,7 +10,7 @@
 | Ator(es)                             |Primário: Secretário<br>Secundário: Aluno, Professor|
 | Prioridade                           |Alta                             |
 | Risco                                |Baixo                             |
-| Pré-condições / Suposições           |                             |
+| Pré-condições / Suposições           |1. O secretário está com o sistema iniciado na tela principal<br>2. A taxa de filiação já foi paga;|
 | Trigger                              |                             |
 | Fluxo de Eventos                     |                             |
 | Fluxo Alternativo                    |                             |
