@@ -7,7 +7,7 @@
 | ------------------------------------ | --------------------------- |
 | Identificador                        |UC001                         |
 | Descrição                            |Registra Aluno no Sistema |
-| Ator(es)                             |Primário: Secretário Secundário:Aluno, Professor|
+| Ator(es)                             |Primário: Secretário<br>Secundário:Aluno, Professor|
 | Prioridade                           |                             |
 | Risco                                |                             |
 | Pré-condições / Suposições           |                             |
