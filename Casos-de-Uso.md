@@ -101,15 +101,15 @@
 | --- | --- |
 | Identificador | UC006 |
 | Descrição | Pesquisa por alunos cadastrados no sistema |
-| Ator(es) | Primário: Secretário. <br/> Secundário: Aluno, Professor. |
+| Ator(es) | Primário: Secretário. |
 | Prioridade | Alta |
 | Risco | Baixo |
-| Pré-condições / Suposições | 1. A máquina do secretário está operável. <br/> 2. O secretário entrou no sistema com seu login e está na tela principal. <br/> 3. Já existem alunos cadastrados no sistema. <br/> 4. O secretário já sabe qual aluno vai buscar e alguns dados sobre ele. <br/> |
-| Trigger | O Secretário necessita dos dados de um aluno; <br> Atualizar aluno; <br> Deletar aluno. |
-| Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema; <br/> 2. O Sistema exibe a tela de busca de alunos, com a opção de buscar por 'Nº Filiado', 'Nome', 'RG' ou 'CPF'; <br/> 3. O Secretário fornece ao sistema um dos dados que ele sabe sobre o aluno; <br/> 4. O Secretário seleciona a opção “Buscar”; <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. |
-| Fluxo Alternativo | <u>4.a O Sistema não encontrou nenhum Aluno com os dados informados.</u> <br> 4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. <br><br> <u>4.b Dados inválidos foram fornecidos.</u> <br> 4.b.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 4.b.2 Retorna para o passo 2. <br><br> <u>4.c Nenhum dado foi fornecido.</u> <br> 4.c.1 O Sistema informa que nenhum dado foi fornecido e solicita que o secretário digite ao menos um campo para pesquisa; <br> 4.c.2 Retorna para o passo 2. |
+| Pré-condições / Suposições | 1. Já existem alunos cadastrados no sistema; <br/> 2. O secretário já sabe qual aluno vai buscar e algumas dados sobre ele; <br/> 3. O secretário está com o sistema iniciado na tela principal. |
+| Trigger | O Secretário necessita dos dados de um aluno; <br> Atualização de aluno. |
+| Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Aluno” no sistema; <br/> 2. O Sistema exibe a tela de busca de alunos; <br/> 3. O Secretário fornece ao sistema os dados que ele já sabe sobre o aluno; <br/> 4. O Secretário seleciona a opção “Buscar”; <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis alunos que o Secretário estava procurando. |
+| Fluxo Alternativo | <u>4.a O Sistema não encontrou nenhum Aluno com os dados informados.</u> <br> 4.a.1 O Sistema informa que nenhum aluno foi encontrado com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. |
 | Pós-condições | |
-| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
+| Requisitos não-funcionais relacionados | Performance |
 
 
 ***
