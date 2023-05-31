@@ -159,13 +159,13 @@
 | Descrição | Atualiza os dados pessoais de um professor previamente cadastrado no sistema |
 | Ator(es) | Primário: Secretário. <br/> Secundário: Professor. |
 | Prioridade | Alta |
-| Risco | Médio |
-| Pré-condições / Suposições | 1. A máquina do secretário está operável. <br/> 2. O secretário entrou no sistema com seu login e está na tela principal. <br/> 3. O professor já deve estar cadastrado no sistema. <br/> 4. O Secretário sabe o número de registro do Professor na Federação, ou sabe outras informações para que possa localizá-lo no sistema. <br/> |
+| Risco | Baixo |
+| Pré-condições / Suposições | 1. O Secretário sabe o número de registro do Professor, ou sabe outras informações para que possa localizá-lo no sistema; <br/> 2. O Secretário está com o sistema iniciado na tela principal. |
 | Trigger | Mudanças nos dados pessoais do Professor são notificados ao Secretário pelo mesmo. |
-| Fluxo de Eventos | 1. O Secretário seleciona a opção “Atualizar Professor” no sistema; <br/> 2. O Sistema exibe a tela de atualização de professores, com a opção de buscar o professor a ser atualizado por 'Nº Filiado', 'Nome', 'RG' ou 'CPF'; <br/> 3. O Secretário fornece ao sistema algum dado que possa localizar o Professor a ser atualizado; <br/> 4. O Sistema exibe os dados do Professor a ser atualizado; <br> 5. O Secretário fornece os novos dados do Professor; <br> 6. O Secretário seleciona a opção “Atualizar Dados”; <br> 7. O Sistema confirma a atualização dos dados do Professor. |
-| Fluxo Alternativo | <u>3.a O Sistema não encontrou nenhum Professor com os dados informados.</u> <br> 3.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos; <br> 3.a.2 Retorna para o passo 2. <br><br> <u>3.b Dados inválidos foram fornecidos.</u> <br> 3.b.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 3.b.2 Retorna para o passo 2. <br><br> <u>3.c Nenhum dado foi fornecido.</u> <br> 3.c.1 O Sistema informa que nenhum dado foi fornecido e solicita que o secretário digite ao menos um campo para pesquisa; <br> 3.c.2 Retorna para o passo 2. <br><br> <u>6.a Dados inválidos foram fornecidos.</u> <br> 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 6.a.2 Retorna para o passo 5. <br><br> <u>6.b Dados obrigatórios não foram fornecidos.</u> <br> 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 6.b.2 Retorna para o passo 5. |
-| Pós-condições | O sistema armazena o histórico de modificações, com as informações do 'nome do professor atualizado', 'nome do secretário' e 'campos modificados' |
-| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
+| Fluxo de Eventos | 1. O Secretário seleciona a opção “Atualizar Professor” no sistema; <br/> 2. O Sistema exibe a tela de atualização de professores; <br/> 3. O Secretário fornece ao sistema o número de registro do Professor a ser atualizado; <br/> 4. O Sistema exibe os dados do Professor a ser atualizado; <br> 5. O Secretário fornece os novos dados do Professor; <br> 6. O Secretário seleciona a opção “Atualizar Dados”; <br> 7. O Sistema confirma a atualização dos dados do Professor. |
+| Fluxo Alternativo | <u>3.a O Secretário não sabe o número de registro do Professor.</u> <br> 3.a.1 O Secretário seleciona a opção “Procurar Professor”; <br> 3.a.2 O Sistema mostra a tela de busca de professores; <br> <u>3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre o professor; <br> 3.a.4 O Secretário seleciona a opção “Buscar”; <br> 3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando; <br> 3.a.6 O Secretário seleciona o Professor que está procurando.</u> <br> 6.a Dados inválidos foram fornecidos. <br> 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> <br> <u>6.b Dados obrigatórios não foram fornecidos.</u> <br> 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 6.b.2 Retorna para o passo 3. |
+| Pós-condições |  |
+| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade |
 
 
 ***
@@ -176,15 +176,15 @@
 | --- | --- |
 | Identificador | UC010 |
 | Descrição | Pesquisa por professores cadastrados no sistema |
-| Ator(es) | Primário: Secretário. <br/> Secundário: Professor. |
+| Ator(es) | Primário: Secretário.  |
 | Prioridade | Alta |
 | Risco | Baixo |
-| Pré-condições / Suposições | 1. A máquina do secretário está operável. <br/> 2. O secretário entrou no sistema com seu login e está na tela principal. <br/> 3. Já existem professores cadastrados no sistema. <br/> 4. O secretário já sabe qual professor vai buscar e alguns dados sobre ele. <br/> |
-| Trigger | O Secretário necessita dos dados de um professor; <br> Atualizar professor; <br> Deletar professor. |
-| Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema; <br/> 2. O Sistema exibe a tela de busca de professores, com a opção de buscar por 'Nº Filiado', 'Nome', 'RG' ou 'CPF'; <br/> 3. O Secretário fornece ao sistema um dos dados que ele sabe sobre o professor; <br/> 4. O Secretário seleciona a opção “Buscar”; <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando. |
-| Fluxo Alternativo | <u>4.a O Sistema não encontrou nenhum Professor com os dados informados.</u> <br> 4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. <br><br> <u>4.b Dados inválidos foram fornecidos.</u> <br> 4.b.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 4.b.2 Retorna para o passo 2. <br><br> <u>4.c Nenhum dado foi fornecido.</u> <br> 4.c.1 O Sistema informa que nenhum dado foi fornecido e solicita que o secretário digite ao menos um campo para pesquisa; <br> 4.c.2 Retorna para o passo 2. |
+| Pré-condições / Suposições | 1. Já existem professores cadastrados no sistema; <br/> 2. O secretário já sabe qual professor vai buscar e algumas dados sobre ele; <br/> 3. O secretário está com o sistema iniciado na tela principal. <br/> |
+| Trigger | O Secretário necessita dos dados de um professor; <br> Atualização de professor. |
+| Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Professor” no sistema; <br/> 2. O Sistema exibe a tela de busca de professores; <br/> 3. O Secretário fornece ao sistema os dados que ele já sabe sobre o professor; <br/> 4. O Secretário seleciona a opção “Buscar”; <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis professores que o Secretário estava procurando. |
+| Fluxo Alternativo | <u>4.a O Sistema não encontrou nenhum Professor com os dados informados.</u> <br> 4.a.1 O Sistema informa que nenhum professor foi encontrado com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. |
 | Pós-condições | |
-| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
+| Requisitos não-funcionais relacionados | Performance |
 
 
 ***
@@ -210,16 +210,16 @@
 | | Caso de Uso |
 | --- | --- |
 | Identificador | UC012 |
-| Descrição | Registra um entidade no sistema |
-| Ator(es) | Primário: Secretário. <br/> Secundário: Professor. |
+| Descrição | Registra uma entidade no sistema |
+| Ator(es) | Primário: Secretário. |
 | Prioridade | Alta |
 | Risco | Baixo |
-| Pré-condições / Suposições | 1. A máquina do secretário está operável. <br/> 2. O secretário entrou no sistema com seu login e está na tela principal. <br/> 3. Uma nova entidade precisa ser associada a um professor <br/> |
+| Pré-condições / Suposições | 1. O secretário está com o sistema iniciado na tela principal. <br/> |
 | Trigger | Uma nova entidade oferece prática de Judô |
 | Fluxo de Eventos | 1. O Professor informa que ministra aulas em uma entidade que ainda não está cadastrada no sistema e fornece-lhe os dados sobre a Entidade; <br/> 2. O Secretário seleciona a opção “Cadastrar Entidade” no sistema; <br/> 3. O Sistema exibe a tela de cadastro de entidades; <br> 4. O Secretário insere os dados da Entidade no sistema; <br> 5. O Secretário seleciona a opção “Confirmar Cadastro”; <br> 6. O Sistema confirma o cadastro da entidade. |
 | Fluxo Alternativo | <u>5.a Dados inválidos foram fornecidos.</u> <br> 5.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 5.a.2 Retorna para o passo 3. <br><br> <u>5.b Dados obrigatórios não foram fornecidos.</u> <br> 5.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 5.b.2 Retorna para o passo 3. |
-| Pós-condições | 1. O Sistema armazena os dados da Entidade cadastrada |
-| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
+| Pós-condições |  |
+| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade |
 
 
 ***
@@ -232,13 +232,13 @@
 | Descrição | Atualiza os dados de uma entidade previamente cadastrada no sistema |
 | Ator(es) | Primário: Secretário. |
 | Prioridade | Alta |
-| Risco | Médio |
-| Pré-condições / Suposições | 1. A máquina do secretário está operável. <br/> 2. O secretário entrou no sistema com seu login e está na tela principal. <br/> 3. A entidade já deve estar cadastrada no sistema. <br/> 4. O Secretário sabe alguma informação para que possa localizá-la no sistema. <br/> |
+| Risco | Baixo |
+| Pré-condições / Suposições | 1. O Secretário está com o sistema iniciado na tela principal. |
 | Trigger | Mudanças nos dados da entidade são notificados ao Secretário. |
-| Fluxo de Eventos | 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema; <br/> 2. O Sistema exibe a tela de atualização de entidades, com a opção de buscar a entidade a ser atualizada por 'Nome' ou 'CNPJ'; <br/> 3. O Secretário fornece ao sistema algum dado que possa localizar a Entidade a ser atualizada; <br/> 4. O Sistema exibe os dados da Entidade a ser atualizada; <br> 5. O Secretário fornece os novos dados da Entidade; <br> 6. O Secretário seleciona a opção “Atualizar Dados”; <br> 7. O Sistema confirma a atualização dos dados da Entidade. |
-| Fluxo Alternativo | <u>3.a O Sistema não encontrou nenhuma Entidade com os dados informados.</u> <br> 3.a.1 O Sistema informa que nenhuma entidade foi encontrada com os dados fornecidos; <br> 3.a.2 Retorna para o passo 2. <br><br> <u>3.b Dados inválidos foram fornecidos.</u> <br> 3.b.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 3.b.2 Retorna para o passo 2. <br><br> <u>3.c Nenhum dado foi fornecido.</u> <br> 3.c.1 O Sistema informa que nenhum dado foi fornecido e solicita que o secretário digite ao menos um campo para pesquisa; <br> 3.c.2 Retorna para o passo 2. <br><br> <u>6.a Dados inválidos foram fornecidos.</u> <br> 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 6.a.2 Retorna para o passo 5. <br><br> <u>6.b Dados obrigatórios não foram fornecidos.</u> <br> 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 6.b.2 Retorna para o passo 5. |
-| Pós-condições | O sistema armazena o histórico de modificações, com as informações do 'nome da entidade atualizada', 'nome do secretário' e 'campos modificados' |
-| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
+| Fluxo de Eventos | 1. O Secretário seleciona a opção “Atualizar Entidade” no sistema; <br/> 2. O Sistema exibe a tela de atualização de entidades; <br/> 3. O Secretário fornece ao sistema o número de registro da Entidade a ser atualizada; <br/> 4. O Sistema exibe os dados da Entidade a ser atualizada; <br> 5. O Secretário fornece os novos dados da Entidade; <br> 6. O Secretário seleciona a opção “Atualizar Dados”; <br> 7. O Sistema confirma a atualização dos dados da Entidade. |
+| Fluxo Alternativo | <u>3.a O Secretário não sabe o número de registro da Entidade.</u> <br> 3.a.1 O Secretário seleciona a opção “Procurar Entidade”; <br> 3.a.2 O Sistema mostra a tela de busca de entidades; <br> 3.a.3 O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade; <br> 3.a.4 O Secretário seleciona a opção “Buscar”; <br> 3.a.5 De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando; <br> 3.a.6 O Secretário seleciona a Entidade que está procurando.  <br><br> <u>6.a Dados inválidos foram fornecidos.</u> <br> 6.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 6.a.2 Retorna para o passo 2. <br><br> <u>6.b Dados obrigatórios não foram fornecidos.</u> <br> 6.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos; <br> 6.b.2 Retorna para o passo 2. |
+| Pós-condições |  |
+| Requisitos não-funcionais relacionados | Usabilidade <br> Integridade de Dados |
 
 
 ***
@@ -271,12 +271,12 @@
 | Ator(es) | Primário: Secretário. |
 | Prioridade | Alta |
 | Risco | Baixo |
-| Pré-condições / Suposições | 1. A máquina do secretário está operável. <br/> 2. O secretário entrou no sistema com seu login e está na tela principal. <br/> 3. Já existem entidades cadastrados no sistema. <br/> 4. O secretário já sabe qual entidade vai buscar e alguns dados sobre ele. <br/> |
-| Trigger | O Secretário necessita dos dados de uma entidade; <br> Atualizar entidade; <br> Deletar entidade. |
-| Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema; <br/> 2. O Sistema exibe a tela de busca de entidades, com a opção de buscar por 'Nome' ou 'CNPJ'; <br/> 3. O Secretário fornece ao sistema um dos dados que ele sabe sobre a entidade; <br/> 4. O Secretário seleciona a opção “Buscar”; <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando. |
-| Fluxo Alternativo | <u>4.a O Sistema não encontrou nenhuma Entidade com os dados informados.</u> <br> 4.a.1 O Sistema informa que nenhuma entidade foi encontrada com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. <br><br> <u>4.b Dados inválidos foram fornecidos.</u> <br> 4.b.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos; <br> 4.b.2 Retorna para o passo 2. <br><br> <u>4.c Nenhum dado foi fornecido.</u> <br> 4.c.1 O Sistema informa que nenhum dado foi fornecido e solicita que o secretário digite ao menos um campo para pesquisa; <br> 4.c.2 Retorna para o passo 2. |
+| Pré-condições / Suposições | 1. Já existem entidades cadastradas no sistema; <br/> 2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela; <br/> 3. O secretário está com o sistema iniciado na tela principal. <br/> |
+| Trigger | O Secretário necessita dos dados de uma entidade; <br> Atualizar entidade. |
+| Fluxo de Eventos | 1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema; <br/> 2. O Sistema exibe a tela de busca de entidades; <br/> 3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade; <br/> 4. O Secretário seleciona a opção “Buscar”; <br> 5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando. |
+| Fluxo Alternativo | <u>4.a O Sistema não encontrou nenhuma Entidade com os dados informados.</u> <br> 4.a.1 O Sistema informa que nenhuma entidade foi encontrada com os dados fornecidos; <br> 4.a.2 Retorna para o passo 2. |
 | Pós-condições | |
-| Requisitos não-funcionais relacionados | Usabilidade <br> Confiabilidade <br> Performance <br> Integridade |
+| Requisitos não-funcionais relacionados |  Performance |
 
 
 ***
